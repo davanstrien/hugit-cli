@@ -22,7 +22,10 @@
 [pre-commit]: https://github.com/pre-commit/pre-commit
 [black]: https://github.com/psf/black
 
-**Warning**: this code is very much a work in progress and is primarily being intended for a particular workflow. It may not work well (or at all) for your workflow.
+> **Archived (December 2026):** `hugit` is no longer maintained and this repository is archived.
+> It was a 2022 prototype built for the `flyswot` workflow; uploading `ImageFolder`-style image datasets to the Hugging Face Hub is now best done directly with:
+> - the [`hf` CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) (`hf upload` / `hf upload-large-folder`), or
+> - [`datasets`](https://huggingface.co/docs/datasets/image_dataset) (`load_dataset("imagefolder", data_dir=...)` and `push_to_hub()`).
 
 `hugit` is a command line tool for loading ImageFolder style datasets into a 🤗 `datasets` `Dataset` and pushing to the 🤗 hub.
 
